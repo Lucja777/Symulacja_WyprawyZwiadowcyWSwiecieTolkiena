@@ -1,10 +1,14 @@
 ==============================================================================
+
 URUCHOMIENIE SYMULATORA
+
 ==============================================================================
 python main.py
 
 ==============================================================================
+
 SYMULATOR WYPRAWY ZWIADOWCY PO DWUWYMIAROWYM ŚWIECIE
+
 ==============================================================================
 Jesteś Zwiadowcą w świecie inspirowanym opowieściami Tolkiena.
 Twoim zadaniem jest przejść przez niebezpieczne krainy, pilnować zasobów,
